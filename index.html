@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrossel — Ana Paula Heinen</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0F0A1E;
+      color: #F5E6C8;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      padding: 48px 20px 80px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #B8860B;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(22px, 5vw, 34px);
+      font-weight: 400;
+      color: #F5E6C8;
+      line-height: 1.3;
+      margin-bottom: 18px;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 2px;
+      background: #B8860B;
+      margin: 0 auto 18px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #9b8d75;
+      letter-spacing: 0.04em;
+    }
+
+    /* Grid de cards lado a lado em desktop, coluna em mobile */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-num {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      color: #B8860B;
+      text-transform: uppercase;
+    }
+
+    .card-wrap img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      display: block;
+      border-radius: 4px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-wrap img:hover {
+      transform: scale(1.018);
+      box-shadow: 0 14px 44px rgba(0,0,0,0.75);
+    }
+
+    .card-title {
+      font-size: 12px;
+      color: #7a6f5e;
+      letter-spacing: 0.06em;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 72px;
+      font-size: 11px;
+      color: #3a3028;
+      letter-spacing: 0.1em;
+    }
+
+    footer span {
+      color: #B8860B;
+    }
+
+    /* Mobile: coluna única */
+    @media (max-width: 480px) {
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <p class="label">Preview — Post Âncora de Maio</p>
+  <h1>Por que eu DECIDI<br>largar as terapias energéticas</h1>
+  <div class="gold-line"></div>
+  <p class="subtitle">@anaheinenterapeuta &nbsp;·&nbsp; 9 cards &nbsp;·&nbsp; 19 de maio de 2026</p>
+</header>
+
+<div class="grid">
+
+  <div class="card-wrap">
+    <p class="card-num">01 / 09 &nbsp;·&nbsp; Capa</p>
+    <img src="01-cover.png" alt="Card 01 — Capa" loading="lazy">
+    <p class="card-title">Hook — DECIDI largar tudo.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">02 / 09 &nbsp;·&nbsp; A Busca</p>
+    <img src="02-busca.png" alt="Card 02 — A Busca" loading="lazy">
+    <p class="card-title">Durante muito tempo, só queria me curar.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">03 / 09 &nbsp;·&nbsp; O Mergulho</p>
+    <img src="03-mergulho.png" alt="Card 03 — O Mergulho" loading="lazy">
+    <p class="card-title">Mergulhei de cabeça nas terapias.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">04 / 09 &nbsp;·&nbsp; As Dúvidas</p>
+    <img src="04-duvidas.png" alt="Card 04 — As Dúvidas" loading="lazy">
+    <p class="card-title">Com o tempo as perguntas começaram.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">05 / 09 &nbsp;·&nbsp; A Virada</p>
+    <img src="05-encontro.png" alt="Card 05 — A Virada" loading="lazy">
+    <p class="card-title">Encontro verdadeiro com Cristo.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">06 / 09 &nbsp;·&nbsp; O Que Encontrei</p>
+    <img src="06-encontrei.png" alt="Card 06 — O Que Encontrei" loading="lazy">
+    <p class="card-title">Em Cristo encontrei o que nunca achei.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">07 / 09 &nbsp;·&nbsp; O Versículo</p>
+    <img src="07-versiculo.png" alt="Card 07 — O Versículo" loading="lazy">
+    <p class="card-title">2 Coríntios 5:17</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">08 / 09 &nbsp;·&nbsp; Para Você</p>
+    <img src="08-para-voce.png" alt="Card 08 — Para Você" loading="lazy">
+    <p class="card-title">Talvez você esteja onde eu estava.</p>
+  </div>
+
+  <div class="card-wrap">
+    <p class="card-num">09 / 09 &nbsp;·&nbsp; CTA</p>
+    <img src="09-cta.png" alt="Card 09 — CTA" loading="lazy">
+    <p class="card-title">Comenta HISTÓRIA aqui embaixo.</p>
+  </div>
+
+</div>
+
+<footer>
+  Produzido por <span>Kaempf Business</span> para Ana Paula Heinen &nbsp;·&nbsp; Maio 2026
+</footer>
+
+</body>
+</html>
